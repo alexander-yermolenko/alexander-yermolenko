@@ -5,7 +5,7 @@ I'm most interested in C++, algorithms and the systems behind financial markets.
 
 ## What I'm working on
 
-- **Equili**: a hybrid crypto exchange. Orders are matched off-chain by a C++ engine, while funds stay in an on-chain vault that the operator can't touch. Right now I'm building the order book and matching engine.
+- **[Equili](https://github.com/alexander-yermolenko/equili)**: a hybrid crypto exchange. Orders are matched off-chain by a C++23 engine, while funds will stay in an on-chain vault that the operator can't touch. The engine is ready: order books, exact balances, crash recovery, and about 780,000 commands per second on one thread, in memory. Next I'm writing the vault, a smart contract in Solidity.
 - **[CSES solutions](https://github.com/alexander-yermolenko/cses)**: working through the 400 problems of the CSES Problem Set in C++23, alongside the *Competitive Programmer's Handbook*.
 
 ## Highlights
@@ -32,4 +32,5 @@ I'm most interested in C++, algorithms and the systems behind financial markets.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/alexander-yermolenko-0416542a3)
+[LinkedIn](https://www.linkedin.com/in/alexander-yermolenko)
+[Telegram](https://t.me/alexanderyermolenko)
